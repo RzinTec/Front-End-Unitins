@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aula 4</title>
+</head>
+
+<body>
+    <!-- Tabela -->
+    <section>
+        <table>
+            <h2>Planilha Financeira</h2>
+            <caption>Setembro</caption>
+            <thead>
+                <tr>
+                    <th>Cartão de credito</th>
+                    <th>Água</th>
+                    <th>Energia</th>
+                    <th>Academia</th>
+                    <th>Total</th>
+                    <th>Observações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2,000.00</td>
+                    <td>150.00</td>
+                    <td>300.00</td>
+                    <td>130.00</td>
+                    <td>2,580.00</td>
+                    <td>Mês OK</td>
+                </tr>
+                <tr>
+                    <td>2,000.00</td>
+                    <td>150.00</td>
+                    <td>300.00</td>
+                    <td>130.00</td>
+                    <td>2,580.00</td>
+                    <td>Mês OK</td>
+                </tr>
+                <tr>
+                    <td>2,000.00</td>
+                    <td>150.00</td>
+                    <td>300.00</td>
+                    <td>130.00</td>
+                    <td>2,580.00</td>
+                    <td>Mês OK</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section>
+        <h1>Formulário de Contato</h1>
+        <form method="post" action="contato.html">
+        <div>
+            <label>Nome:</label>
+            <input type="text" name="nome"/>
+        </div>
+        <div>
+            <label>E-Mail:</label>
+            <input type="email" name="email" required/>
+        </div>
+        <div>
+            <label>CPF:</label>
+            <input type="text" name="CPF" minlength="11" maxlength="14"/>
+        </div>
+        <div>
+            <label>Data de nascimento:</label>
+            <input type="date" name="data_de_nascimento"/>
+        </div>
+        <div>
+            <select name="disciplina">
+                <option value="">Escolha uma opção</option>
+                <option>Desenvolvimento Front-end</option>
+                <option>Algoritmos e Lógica de programação I</option>
+            </select>
+        </div>
+        <div>
+            <p>Escolha o sexo</p>
+            <input type="radio" name="sexo_feminino"/>
+            <label>Feminino</label>
+            <input type="radio" name="sexo_masculino"/>
+            <label>Masculino</label>
+        </div>
+        <div>
+            <fieldset>
+                <legend>Escolha uma opção</legend>
+                <input type="checkbox" name="escolhaumaopcao"/>
+                <label>Opção 1</label>
+            </fieldset>
+        </div>
+        <div>
+            <label>Mensagem:</label>
+            <textarea name="mensagem"></textarea>
+        </div>
+        <div>
+            <label>Login:</label>
+            <input type="text" name="login"/>
+        </div>
+        <div>
+            <label>Senha:</label>
+            <input type="password" name="senha"/>
+        </div>
+        <div>
+            <input type="submit" value="Enviar"/>
+            <input type="reset" value="Limpar"/>
+        </div>
+        </form>
+    </section>
+</body>
+
+</html>
